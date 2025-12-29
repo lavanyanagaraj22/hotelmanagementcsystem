@@ -1,0 +1,785 @@
+[
+  {
+    "room_id": "SR-001",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/33/94/4d/33944da775d04ba71065574d6fe6998b.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$80",
+    "rating": "4.5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":{
+    "required": false
+  }
+   
+  },
+  {
+    "room_id": "SR-002",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/43/5e/5c/435e5c30caf1f8968c638556bd8dbe2e.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$100",
+    "rating": "5",
+    "room_service": "Service",
+    "room_offer": "30% discount", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SR-003",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/88/d8/33/88d83333023e3567cd5f971ecbbf3e7b.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SR-004",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/88/d8/33/88d83333023e3567cd5f971ecbbf3e7b.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SR-005",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/88/d8/33/88d83333023e3567cd5f971ecbbf3e7b.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SR-006",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/88/d8/33/88d83333023e3567cd5f971ecbbf3e7b.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "50% Discount", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+
+  {
+    "room_id": "SR-007",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/88/d8/33/88d83333023e3567cd5f971ecbbf3e7b.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+    {
+    "room_id": "SR-008",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/64/f8/35/64f835bef30589dc626b6a2cea6e1886.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SR-009",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/64/f8/35/64f835bef30589dc626b6a2cea6e1886.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SR-010",
+    "category": "Single",
+    "room_photos": [
+      "https://i.pinimg.com/736x/64/f8/35/64f835bef30589dc626b6a2cea6e1886.jpg",
+      "https://i.pinimg.com/736x/88/c7/04/88c7040eb0be6f343c2853ccefc8d9f2.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/94/f3/c7/94f3c768e256d5aa0b1e772b6fa0f36e.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg",
+      "https://i.pinimg.com/1200x/68/cd/6f/68cd6f0916601a77ddd1e2a33d485f2f.jpg"
+    ],
+    "price": "$150",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-001",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$350",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "50% Discount", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-002",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$350",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-003",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$450",
+    "rating": "5",
+    "room_service": "Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-004",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$300",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-005",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$350",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-006",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$500",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "30% discount", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-007",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$400",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-008",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$550",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "50% Discount", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-009",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$350",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DR-010",
+    "category": "Double",
+    "room_photos": [
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ef/ff/34/efff34937ef6991f999af0dc07a723ff.jpg",
+      "https://i.pinimg.com/736x/ca/1a/a5/ca1aa590c8a9ed4e36b18ca68b6d5942.jpg",
+      "https://i.pinimg.com/736x/42/0c/b4/420cb4d3a5064644a39ed70769dafa0f.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-001",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-002",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-003",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-004",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-005",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-006",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-007",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-008",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-009",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "DUBX-010",
+    "category": "Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/3d/5c/52/3d5c52030f8836cb54d6e86eb6ce98ce.jpg",
+      "https://i.pinimg.com/1200x/88/ca/a2/88caa2eb3498db3eb8a214f45f13e12f.jpg",
+      "https://i.pinimg.com/1200x/0a/1b/f7/0a1bf73280638f9f06a89aaca9bb0b66.jpg",
+      "https://i.pinimg.com/1200x/97/85/2f/97852f2ec5dbe0dc689957c345b6923b.jpg"
+    ],
+    "price": "$370",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-001",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-002",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-003",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-004",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-005",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-006",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-007",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-008",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-009",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "SUDX-010",
+    "category": "Super Deluxe",
+    "room_photos": [
+      "https://i.pinimg.com/736x/24/c1/ad/24c1ad034079e40f0f38b12deed34b3a.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/08/3c/fe/083cfec79cbd7d2a88f5642b2c4ad1c8.jpg",
+      "https://i.pinimg.com/1200x/33/75/48/3375488c64a4c214af9f89b66de82ab1.jpg",
+      "https://i.pinimg.com/736x/e2/7c/d7/e27cd7158775b3379babbdda42ed12ee.jpg"
+    ],
+    "price": "$870",
+    "rating": "5",
+    "room_service": "No Service",
+    "room_offer": "No Offer"
+    , "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  },
+  {
+    "room_id": "VIP-001",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer", "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-002",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-003",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-004",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest."
+  ,"booking":"false"
+  },
+  {
+    "room_id": "VIP-005",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-006",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-007",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-008",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-009",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+     "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  
+  },
+  {
+    "room_id": "VIP-010",
+    "category": "VIP ROOM",
+    "room_photos": [
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg",
+      "https://i.pinimg.com/736x/33/79/37/337937a7430c629a9efa51c5a51ce77e.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/dc/3a/71/dc3a712d383f1d8677461a87f09c2be6.jpg",
+      "https://i.pinimg.com/1200x/37/b5/96/37b596a098e93930c5f4ab1fa466e8cb.jpg"
+    ],
+    "price": "$1570",
+    "rating": "5",
+    "room_service": "Food with Service",
+    "room_offer": "No Offer",
+    "description":"Our rooms offer a harmonious blend of comfort and elegance, designed to provide an exceptional stay for every guest.","booking":"false"
+  }
+]
